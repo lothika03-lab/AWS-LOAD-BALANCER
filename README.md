@@ -1,4 +1,4 @@
-<img width="1388" height="896" alt="download" src="https://github.com/user-attachments/assets/319200da-88ad-4812-8bfb-2c237226a395" /><img width="1401" height="919" alt="download" src="https://github.com/user-attachments/assets/2054bba0-1470-42b5-a60a-a2eaa0a3b1b6" /># AWS-LOAD-BALANCER
+# AWS-LOAD-BALANCER
 ### REG NUMBER: 212225040211
 ### NAME: Lothika M
 ## AIM
