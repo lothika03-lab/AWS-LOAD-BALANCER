@@ -34,4 +34,5 @@ Select Web Server 1 (the original instance used to create the AMI) and terminate
 <img width="1437" height="940" alt="image" src="https://github.com/user-attachments/assets/3dbdc944-571f-4ec9-bda4-4b4f8c48337c" />
 <img width="1388" height="897" alt="image" src="https://github.com/user-attachments/assets/aee4d2f7-08dc-4e3c-a5af-02816f000215" />
 
-
+## RESULT:
+Thus, an AMI was created from a running EC2 instance, a Load Balancer was configured to distribute traffic across multiple instances, an Auto Scaling group was set up with a target tracking scaling policy, and the infrastructure was verified to automatically scale out under increased load using CloudWatch alarms.
